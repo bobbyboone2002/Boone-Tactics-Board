@@ -1463,6 +1463,17 @@ useEffect(() => {
 useEffect(() => {
   function handleKeyDown(event: KeyboardEvent) {
 
+    const target = event.target as HTMLElement
+    const isTyping =
+      target.tagName === "INPUT" ||
+      target.tagName === "TEXTAREA" ||
+      target.tagName === "SELECT" ||
+      target.isContentEditable
+
+    if (isTyping) {
+      return
+    }
+
     if (
       (event.key === "Delete" || event.key === "Backspace") &&
       selectedArrow !== null

@@ -928,7 +928,7 @@ export const teams: Team[] = [
     homeColor: "blue",
     homeNumberColor: "white",
     awayColor: "gray",
-    awayNumberColor: "black",
+    awayNumberColor: "white",
     thirdColor: "gold",
     thirdNumberColor: "black",
     activeKit: "home",
@@ -952,6 +952,37 @@ export const teams: Team[] = [
       { id: 17, number: 17, name: "-", positions: ["RWB"] },
       { id: 18, number: 18, name: "-", positions: ["LWB"] },
       { id: 19, number: 19, name: "-", positions: ["CM"] }
+    ]
+  },
+
+  {
+    id: 20261217104,
+    name: "Liberty Christian MS Gray",
+    league: "Custom",
+    homeColor: "navy",
+    homeNumberColor: "white",
+    awayColor: "white",
+    awayNumberColor: "black",
+    thirdColor: "grey",
+    thirdNumberColor: "white",
+    activeKit: "home",
+    roster: [
+      { id: 1, number: 1, name: "Tag", positions: ["GK"] },
+      { id: 2, number: 25, name: "Leif", positions: ["CB"] },
+      { id: 3, number: 26, name: "Jasper", positions: ["CB"] },
+      { id: 4, number: 44, name: "Jack", positions: ["CB"] },
+      { id: 5, number: 12, name: "Logan", positions: ["LWB", "LB"] },
+      { id: 6, number: 36, name: "Mikey T.", positions: ["RWB", "RB"] },
+      { id: 7, number: 30, name: "Coleton", positions: ["CDM"] },
+      { id: 8, number: 42, name: "Ari", positions: ["CM"] },
+      { id: 9, number: 10, name: "Cole", positions: ["CAM"] },
+      { id: 10, number: 35, name: "Roman", positions: ["ST"] },
+      { id: 11, number: 28, name: "Preston", positions: ["ST"] },
+      { id: 12, number: 43, name: "Winston", positions: ["CB"] },
+      { id: 13, number: 32, name: "Trent", positions: ["CB"] },
+      { id: 14, number: 15, name: "Bennett", positions: ["CM"] },
+      { id: 15, number: 14, name: "Austin", positions: ["RB"] },
+      { id: 16, number: 27, name: "Joesph", positions: ["RB"] }
     ]
   }
 ]
