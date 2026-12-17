@@ -8,7 +8,7 @@ export type RosterPlayer = {
 export type Team = {
   id: number
   name: string
-  league: "Custom" | "Premier League"
+  league: "Custom" | "Premier League" | "TAPPS"
   homeColor: string
   homeNumberColor: string
   awayColor: string
