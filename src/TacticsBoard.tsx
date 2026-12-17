@@ -355,7 +355,7 @@ const [showKit, setShowKit] = useState(false)
 
 const [showFormation, setShowFormation] = useState(false)
 
-const [selectedCategory, setSelectedCategory] = useState<"Custom" | "Premier League" | null>(null)
+const [selectedCategory, setSelectedCategory] = useState<"Custom" | "Premier League" | "TAPPS" | null>(null)
 
 const [kitOverrides, setKitOverrides] = useState<Record<number, "home" | "away" | "third">>(() => loadSavedSession().kitOverrides ?? {})
 

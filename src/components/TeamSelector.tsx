@@ -2,8 +2,8 @@ import type { Team } from "../types"
 
 type TeamSelectorProps = {
   teams: Team[]
-  selectedCategory: "Custom" | "Premier League" | null
-  setSelectedCategory: (category: "Custom" | "Premier League" | null) => void
+  selectedCategory: "Custom" | "Premier League" | "TAPPS" | null
+  setSelectedCategory: (category: "Custom" | "Premier League" | "TAPPS" | null) => void
   selectedTeamId: number | null
   loadTeam: (teamId: number) => void
 }
@@ -35,6 +35,10 @@ function TeamSelector({
 
         <button onClick={() => setSelectedCategory("Premier League")}>
           Premier League
+        </button>
+
+        <button onClick={() => setSelectedCategory("TAPPS")}>
+          TAPPS
         </button>
 
       </div>

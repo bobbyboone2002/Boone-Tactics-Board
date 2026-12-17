@@ -957,7 +957,7 @@ export const teams: Team[] = [
 
   {
     id: 20261217104,
-    name: "Liberty Christian MS Gray",
+    name: "MS Gray",
     league: "TAPPS",
     homeColor: "navy",
     homeNumberColor: "white",
